@@ -1,0 +1,24 @@
+{
+  "name": "mcp-learning-ts",
+  "version": "0.1.0",
+  "description": "Minimal end-to-end MCP project for learning (Node.js + TypeScript).",
+  "type": "module",
+  "main": "src/server.ts",
+  "scripts": {
+    "dev": "node --experimental-strip-types src/server.ts",
+    "start": "node --experimental-strip-types src/server.ts",
+    "smoke": "node --experimental-strip-types src/smoke-client.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "codex",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.3",
+    "zod": "^4.3.6"
+  }
+}
